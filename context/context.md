@@ -1,6 +1,6 @@
 # Context — learn_java workspace
 
-> Last updated: 2026-04-05
+> Last updated: 2026-04-09
 
 ## Workspace
 ```
@@ -31,6 +31,13 @@ context/context.md          ← This file
 |---------|------|-------|
 | scalar-registry | `scalar-registry/` | Scalar Docker, port 8088 |
 
+## Project Directory
+```
+projects/   ← Tất cả project mới tạo ra đều để vào đây
+            ← Đã thêm vào .gitignore (không track VCS)
+```
+
 ## Conventions
+- **Mọi project mới tạo ra → `./projects/<project-name>/`** (không để ở root)
 - Mọi kiến thức lý thuyết → skill files, KHÔNG ghi vào memory
 - memory.md chỉ ghi: project context, decisions, bugs, ongoing tasks
